@@ -1,6 +1,6 @@
-import Holidays from "npm:date-holidays";
-import { Hono } from "npm:hono";
-import ical from "npm:ical-generator";
+import Holidays from "date-holidays";
+import { Hono } from "hono";
+import ical from "ical-generator";
 import readme from "./README.md" with { type: "text" };
 
 const app = new Hono();

@@ -1,38 +1,48 @@
 {
   "version": "5",
   "specifiers": {
-    "npm:date-holidays@*": "3.23.14",
+    "npm:date-holidays@*": "3.40.1",
+    "npm:date-holidays@^3.24.0": "3.40.1",
     "npm:hono@*": "4.11.3",
-    "npm:ical-generator@*": "8.0.1"
+    "npm:hono@^4.7.0": "4.11.3",
+    "npm:ical-generator@*": "8.1.1",
+    "npm:ical-generator@^8.1.0": "8.1.1"
   },
   "npm": {
-    "argparse@2.0.1": {
-      "integrity": "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="
-    },
-    "astronomia@4.1.1": {
-      "integrity": "sha512-TcJD9lUC5eAo0/Ji7rnQauX/yQbi0yZWM+JsNr77W3OA5fsrgvuFgubLMFwfw4VlZ29cu9dG/yfJbfvuTSftjg=="
-    },
-    "caldate@2.0.5": {
-      "integrity": "sha512-JndhrUuDuE975KUhFqJaVR1OQkCHZqpOrJur/CFXEIEhWhBMjxO85cRSK8q4FW+B+yyPq6GYua2u4KvNzTcq0w==",
-      "dependencies": [
-        "moment-timezone"
-      ]
-    },
-    "date-bengali-revised@2.0.2": {
-      "integrity": "sha512-q9iDru4+TSA9k4zfm0CFHJj6nBsxP7AYgWC/qodK/i7oOIlj5K2z5IcQDtESfs/Qwqt/xJYaP86tkazd/vRptg=="
-    },
-    "date-chinese@2.1.4": {
-      "integrity": "sha512-WY+6+Qw92ZGWFvGtStmNQHEYpNa87b8IAQ5T8VKt4wqrn24lBXyyBnWI5jAIyy7h/KVwJZ06bD8l/b7yss82Ww==",
+    "@hnw/date-tibetan@1.0.2": {
+      "integrity": "sha512-BlN5wLlbjuBso/D7JbpRC5nizJkXi2WXmayZOJL3dc9R3a6RoCeIFp0aowqMdIcuETF2qpOM1OBoP6rUgW1eBg==",
       "dependencies": [
         "astronomia"
       ]
     },
-    "date-easter@1.0.3": {
-      "integrity": "sha512-aOViyIgpM4W0OWUiLqivznwTtuMlD/rdUWhc5IatYnplhPiWrLv75cnifaKYhmQwUBLAMWLNG4/9mlLIbXoGBQ=="
+    "argparse@3.0.5": {
+      "integrity": "sha512-U1dXhyJkpza1NJXMyVfCTWtELao3TFxb8BW060AdsHFNCOtfRxPCCB9vQTthvAJJv7WdSX1wFBc6r4/y/zeiyw=="
     },
-    "date-holidays-parser@3.4.6": {
-      "integrity": "sha512-qTuO7061IOyOAafjuKJIld4pBe5BhjdKyAayUgoYBaB+7aFnsdraeDLBS0WJpCALcw/RqyG8emoFuSgirW+c7w==",
+    "astronomia@4.3.1": {
+      "integrity": "sha512-P8FuwL/SO5P1/o59EY/GRCzuCWo+y5/uhP0gKtSFTiMXWQTtdojJTmqAhus8P+Xpd4a+6bS46Rib7WYfKyaJOQ=="
+    },
+    "caldate@2.1.0": {
+      "integrity": "sha512-RtO0e0m5Qk36Qqd038V1qn6f8esmbmK16fYlGj9wlack3CD1VGzFJ7B4HacVOprbPkyCR+P3JHnlTYGoMpJUVQ==",
       "dependencies": [
+        "moment-timezone"
+      ]
+    },
+    "date-bengali-revised@2.1.0": {
+      "integrity": "sha512-A/+Bo0lQY8ZaOjIgqxF+qii3b5911HyBGzfYkjQpa3EWsH+kj8gks675D73vzTp4XIuEQqtTg4h+7pJh0sHbuw=="
+    },
+    "date-chinese@2.2.2": {
+      "integrity": "sha512-weMcNWm+v01WBAh3J9CZiqe79890+Yf2m0EYAmvThl0scxsZwhLB2dlD6+Ql2L6BY4wBfAxPpa+FtJYbYD5jeg==",
+      "dependencies": [
+        "astronomia"
+      ]
+    },
+    "date-easter@1.1.0": {
+      "integrity": "sha512-uy13sHOXDrw9ewFdBhHWdLOcDOE3Hk08Bn5DrVYGdcCPy524D86BaaDtKKlpW7IqfI5btOzsTYxnCq+eZQe+Gg=="
+    },
+    "date-holidays-parser@3.7.0": {
+      "integrity": "sha512-41qmuFwuiOE7qwIQCbmF+/WyHc7+eeBWje/3yMiT8pGdSXs+RpXAfY1i6ZD+/6x4ZJPiorwd8V2B4jbjQL09iw==",
+      "dependencies": [
+        "@hnw/date-tibetan",
         "astronomia",
         "caldate",
         "date-bengali-revised",
@@ -43,8 +53,8 @@
         "moment-timezone"
       ]
     },
-    "date-holidays@3.23.14": {
-      "integrity": "sha512-KSYj5VkprA81ojdVkoyIBn9uHYPs9LAZt/iUiYBpICJ2/HkWI/OV9pfYl+MqZSBRtS0aLU3RE0Rc6heTuzcM3Q==",
+    "date-holidays@3.40.1": {
+      "integrity": "sha512-UJHLT4/LgTXdGpdiR41cV9o2m4Ebu8Phu9gFDJOw3Ob0vVWdRHDL+dsG+OJssgs76cFSJdHxn8FRkdf7OjJfXQ==",
       "dependencies": [
         "date-holidays-parser",
         "js-yaml",
@@ -59,27 +69,27 @@
     "hono@4.11.3": {
       "integrity": "sha512-PmQi306+M/ct/m5s66Hrg+adPnkD5jiO6IjA7WhWw0gSBSo1EcRegwuI1deZ+wd5pzCGynCcn2DprnE4/yEV4w=="
     },
-    "ical-generator@8.0.1": {
-      "integrity": "sha512-D7D0HPdjg8dEVTyN3QM95sioJj5/6TPj9wetrpt16tzszVgTIXHSSlreTsLuSSQpF61EdVxxTwYS9TVWr7vF0g==",
+    "ical-generator@8.1.1": {
+      "integrity": "sha512-vorfUDZk4NaVLB7f1pm9AeRGy0jTYn7QUHZCFCMx3EGOz9+yykdAjA1i4ez+ZLAEK55lmutCXvVovEdTj9s1XA==",
       "dependencies": [
         "uuid-random"
       ]
     },
-    "jalaali-js@1.2.7": {
-      "integrity": "sha512-gE+YHWSbygYAoJa+Xg8LWxGILqFOxZSBQQw39ghel01fVFUxV7bjL0x1JFsHcLQ3uPjvn81HQMa+kxwyPWnxGQ=="
+    "jalaali-js@2.0.1": {
+      "integrity": "sha512-qzTmjw6lZ3V4znyNA8ceYoGgFR+CcF+xEfIYZNcK2ZR0mzdMpMZ6iAcdRPvMgxUVdPMh6QLWCANpTcCJow2U+Q=="
     },
-    "js-yaml@4.1.0": {
-      "integrity": "sha512-wpxZs9NoxZaJESJGIZTyDEaYpl0FKSA+FB9aJiyemKhMwkxQg63h4T1KJgUGHpTqPDNRcmmYLugrRjJlBtWvRA==",
+    "js-yaml@5.6.1": {
+      "integrity": "sha512-4JvNA7WykflevZVCbqF7eXF6rlAf6MJnjaHtglP4ZL5IILblKtqDvlrQPoGZ9UayRXn+C8SRMCMj7YV7YJlPrw==",
       "dependencies": [
         "argparse"
       ],
       "bin": true
     },
-    "lodash@4.17.21": {
-      "integrity": "sha512-v2kDEe57lecTulaDIuNTPy3Ry4gLGJ6Z1O3vE1krgXZNrsQ+LFTGHVxVjcXPs17LhbZVGedAJv8XZ1tvj5FvSg=="
+    "lodash@4.18.1": {
+      "integrity": "sha512-dMInicTPVE8d1e5otfwmmjlxkZoUpiVLwyeTdUsi/Caj/gfzzblBcCE5sRHV/AsjuCmxWrte2TNGSYuCeCq+0Q=="
     },
-    "moment-timezone@0.5.46": {
-      "integrity": "sha512-ZXm9b36esbe7OmdABqIWJuBBiLLwAjrN7CE+7sYdCCx82Nabt1wHDj8TVseS59QIlfFPbOoiBPm6ca9BioG4hw==",
+    "moment-timezone@0.6.6": {
+      "integrity": "sha512-LF5AAYsMduXFW2ungr/D9JqNq9ykZyhWgYG6wFtdGZW5ZlBDTBgTUFqW8EC7Fa+Dvs3IMZxlWkSR09sW2D/+0w==",
       "dependencies": [
         "moment"
       ]
